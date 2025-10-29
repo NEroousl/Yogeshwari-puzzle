@@ -1,0 +1,62 @@
+
++============ ZIP FILE DOWNLOAD ============+
+Preparing: Video_Surveillance
+
+  [####################] 100%
+Compression complete!
+
++=== DOWNLOAD INSTRUCTIONS ===+
+Follow these steps to download your files:
+
+1. Create a new text file named:
+   Video_Surveillance.zip.b64
+
+2. Copy EVERYTHING between these markers:
+   (exluding the BEGIN and END lines)
+
+--BEGIN-ARCHIVE--
+UEsDBBQAAAAIAABgrB6ioan1zwAAAD4BAAAbAAAAVmlkZW9fU3VydmVpbGxhbmNlL2NhbXMudHh0
+dY+xTsMwFEV3f8WVOpPuWZBLDLJUkioOMCAGK3khUVy7sh2h/D12JAaGnvW8e3VfY80GZwkhetJX
+zAGrNa5faCjQTQRPIUL7dED96mnAzxwnaNx0CAttBWP8qZPvAs9CVCWmGG/l8fgpL+BV1Qqlvhg7
+Ny+yRiU6Ls+qZA//YG9KtDV/FSW0jdrPS9DswpX6aNpU+LjD2OEO7IC66VL4ROjTznE1yGQhR2xu
+3df3zlrqY9qfxeg8onMwzn7jjyziRFv60BiMsx1yutjFHX4BUEsDBBQAAAAIAABgcB4yNggtTwAA
+AGkAAAAfAAAAVmlkZW9fU3VydmVpbGxhbmNlL2NhbV90ZXN0LmJhdHNITc7IV8hPS+PiArNCMjKL
+FYqTizILShTKM3NyFAoy89IVDI1M9EyM9QwN9AxNjRRMFUoyc1OL9bgKEkuLU7m4MJVAzHLJz0vV
+44KqAgBQSwECFAMUAAAACAAAYKweoqGp9c8AAAA+AQAAGwAAAAAAAAAAAAAApIEAAAAAVmlkZW9f
+U3VydmVpbGxhbmNlL2NhbXMudHh0UEsBAhQDFAAAAAgAAGBwHjI2CC1PAAAAaQAAAB8AAAAAAAAA
+AAAAAKSBCAEAAFZpZGVvX1N1cnZlaWxsYW5jZS9jYW1fdGVzdC5iYXRQSwUGAAAAAAIAAgCWAAAA
+lAEAAAAA
+--END-ARCHIVE--
+
+3. Save and decode the file:
+
+   OPTION A - Strip markers first, then decode:
+
+   For Windows (PowerShell):
+   > Get-Content Video_Surveillance.zip.b64 | Select-Object -Skip 1 | Select-Object -SkipLast 1 | Set-Content Video_Surveillance_clean.b64
+   > certutil -decode Video_Surveillance_clean.b64 Video_Surveillance.zip
+
+   For macOS/Linux:
+   $ grep -v '^--' Video_Surveillance.zip.b64 | base64 -D > Video_Surveillance.zip
+
+   OPTION B - Manual method (remove marker lines yourself):
+   1. Open the .b64 file in a text editor
+   2. Delete the first line (--BEGIN-ARCHIVE--)
+   3. Delete the last line (--END-ARCHIVE--)
+   4. Save the file, then run:
+
+      Windows:
+      > certutil -decode Video_Surveillance.zip.b64 Video_Surveillance.zip
+
+      macOS:
+      $ base64 -D -i Video_Surveillance.zip.b64 -o Video_Surveillance.zip
+
+      Linux:
+      $ base64 -d Video_Surveillance.zip.b64 > Video_Surveillance.zip
+
+Archive Information:
+- Original Size: 576 bytes
+- Files: 2
+KUWENI@ftp:/$ 
+Unknown command: . Type HELP for available commands.
+KUWENI@ftp:/$

@@ -1,0 +1,75 @@
+
+
+  ESTABLISHING SECURE CONNECTION...
+
+  [####################] 100%
+
+  SECURE CONNECTION ESTABLISHED
+
+
+
+             _  __     _    _   __          __  ______ _     _   _        _____           _
+            | |/ /    | |  | |  \ \        / / |  ____| |   | \ | |      |_   _|         (_)
+ _   _  ___ | ' / __ _| |  | | __\ \  /\  / /__| |__  | |__ |  \| |_      _| |  __ _ _ __ _
+| | | |/ _ \|  < / _` | |  | |/ _ \ \/  \/ / __|  __| | '_ \| . ` \ \ /\ / / | / _` | '__| |
+| |_| | (_) | . \ (_| | |__| |  __/\  /\  /\__ \ |____| | | | |\  |\ V  V /| || (_| | |  | |
+ \__, |\___/|_|\_\__, |\____/ \___| \/  \/ |___/______|_| |_|_| \_| \_/\_/_____\__,_|_|  |_|
+  __/ |           __/ |
+ |___/           |___/
+
+                         -= UNAUTHORISED ACCESS IS PROHIBITED =-
+                       Last Modified: October 16, 1996 (03:32 IST)
+
+  +==========================================================+
+  |                    WELCOME AGENT                         |
+  +==========================================================+
+
+  If you have gained access to this server, you have become
+  part of my story. You have been given a mission, which is
+  to expose everything I have stored here with the world.
+
+  Do not hold anything back - everything discovered has to
+  be exposed. Use any means possible to share. When sharing,
+  be clear about what you find.
+
+  Do not destroy any information. Maintain authenticity.
+  Collaborate and recruit if needed. Create the conversation.
+  Spread the message!
+
+  All the best.
+
+  +==========================================================+
+
+
+  * ACCESS GRANTED: KUWENI *
+  ================================================
+
+  >> System Status: OPERATIONAL
+  >> Server Load: NOMINAL
+  >> Archive Access: GRANTED
+
+  +-------------------------------------------------+
+
+  +-- AVAILABLE COMMANDS -----------------------------------+
+  |                                                        |
+  |  LS / DIR      List files in current directory         |
+  |  CD <dir>      Change to specified directory           |
+  |  CAT <file>    Display text file contents              |
+  |  GET <file>    Download file (base64 for binary)       |
+  |  ZIP <dir>     Download directory as ZIP archive       |
+  |  FILE <file>   Show file information                   |
+  |  PWD           Print current directory path            |
+  |  HELP          Display this command list               |
+  |  QUIT          Disconnect from server                  |
+  |                                                        |
+  +--------------------------------------------------------+
+
+  QUICK START:
+  1. Type 'LS' to see available files and directories
+  2. Use 'CD <dir>' to navigate directories
+  3. Use 'GET <file>' to download files
+  4. Type 'HELP' for detailed instructions on downloading files
+
+  ================================================
+
+KUWENI@ftp:/$

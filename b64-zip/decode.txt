@@ -1,0 +1,10 @@
+certutil -decode Documents.zip.b64 Documents.zip
+certutil -decode Logs.zip.b64 Logs.zip
+certutil -decode Photos.zip.b64 Photos.zip
+certutil -decode Sonic_Research.zip.b64 Sonic_Research.zip
+certutil -decode Video_Surveillance.zip.b64 Video_Surveillance.zip
+
+
+
+run with powershell
+
